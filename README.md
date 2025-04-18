@@ -1,6 +1,6 @@
 # Logo and Icons
 
-## Inspi
+## Inspiration
 
 - [Founder fund](https://foundersfund.com/portfolio/)
 - [Founder Collective](https://www.foundercollective.com/collective)
